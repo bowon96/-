@@ -1,0 +1,27 @@
+/* tokens.css (v2) — 레퍼런스: Portfolio Website UX/UI (Marta Neshpil, Behance). 값은 이미지에서 어림한 추정.
+   서체는 고딕 하나(Pretendard). 점으로 된 글자는 쓰지 않는다. */
+:root {
+  --color-bg: #ffffff;
+  --color-ink: #000000;
+  --color-sub: #7a7a7a;
+  --color-line: #d9d9d9;
+  --color-mute: #4a4a4a;     /* 검정 구간의 두 번째 줄 큰 글자 (원본의 점 글자 자리) */
+  --color-accent: #000000;   /* 임시. 포인트 컬러가 정해지면 이 값만 바꾼다 */
+  --font-body: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --font-head: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --font-label: "Pretendard Variable", Pretendard, system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --size-display: clamp(40px, 7vw, 112px);
+  --size-h1: clamp(30px, 4.4vw, 68px);
+  --size-h2: clamp(26px, 3vw, 44px);
+  --size-h3: clamp(20px, 1.8vw, 28px);
+  --size-body: 16px;
+  --size-small: 13px;
+  --leading-body: 1.6;
+  --tracking-body: -0.01em;
+  --space-section: clamp(96px, 13vw, 200px);
+  --space-item: 32px;
+  --radius-pill: 100px;
+  --line-width: 1px;
+}
+
+:root { --space-tight: clamp(40px, 5vw, 72px); }
